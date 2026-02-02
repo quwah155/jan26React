@@ -1,0 +1,94 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background: #ffffff;
+}
+
+/* PAGE CENTERING */
+.page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* LOGIN CARD */
+.login-box {
+  width: 360px;
+  text-align: center;
+}
+
+/* TITLE */
+.login-box h1 {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+/* SUBDOMAIN LABEL */
+.subdomain-text {
+  text-align: left;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+/* INPUT */
+.input-wrapper {
+  display: flex;
+  align-items: center;
+  border: 1px solid #d8dcde;
+  border-radius: 12px;
+  padding: 14px;
+  margin-bottom: 14px;
+}
+
+.input {
+  border: none;
+  outline: none;
+  font-size: 16px;
+  flex: 1;
+}
+
+.suffix {
+  font-size: 16px;
+  color: #555;
+}
+
+/* FORGOT LINK */
+.forgot {
+  display: block;
+  text-align: left;
+  font-size: 14px;
+  margin-bottom: 24px;
+  color: #000;
+  text-decoration: underline;
+}
+
+/* BUTTONS */
+.btn {
+  width: 100%;
+  padding: 16px;
+  border-radius: 999px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-bottom: 14px;
+  border: none;
+}
+
+
+.primary {
+  background: #c6f56f;
+  font-weight: 600;
+}
+
+
+.secondary {
+  background: #fff;
+  border: 1px solid #d8dcde;
+  font-weight: 600;
+}
